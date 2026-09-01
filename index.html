@@ -1,0 +1,150 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Hao Zhou</title>
+  <meta name="author" content="Hao Zhou">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link rel="icon" type="image/png" href="static/favicon.png">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KVK6EML3WQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-KVK6EML3WQ');
+  </script>
+</head>
+
+<body>
+  <section class="introduction">
+    <div class="bio">
+      <h2 class="name">Hao Zhou</h2>
+      <p>
+        I am a CS Ph.D. student at University of Illinois Chicago. My research interests lie in 
+          computational, sample-efficient, and safe robot learning.
+      </p>
+      <p style="text-align:center">
+        <a href="mailto:hzhou134@uic.edu">Email</a> &nbsp/&nbsp
+        <a href="https://scholar.google.com/citations?user=vaHqJOkAAAAJ&hl=en">Google Scholar</a>
+        &nbsp/&nbsp
+        <a href="static/CV.pdf">CV</a> &nbsp/&nbsp
+        <a href="https://github.com/haozhou000">Github</a>
+      </p>
+    </div>
+    <img class="profile-photo" src="static/me.jpeg" alt="Hao Zhou">
+  </section>
+
+  <section class="research">
+    <h2>Research</h2>
+
+    <article class="paper">
+      <div class="paper-media">
+        <video class="paper-video" width="100%" height="100%" muted autoplay loop>
+          <source src="project/iros26.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div class="paper-content">
+        <b class="paper-title">Certifiable Safe Model-Based Reinforcement Learning 
+          with Control-Affine Dynamics Approximation</b>
+        <p class="paper-authors">
+          <a href="https://haozhou000.github.io/">Hao Zhou</a>,
+          <a href="https://yanzezhang97.github.io/">Yanze Zhang</a>,
+          <a>Cameron Reid</a>,
+          <a href="https://www.cs.uic.edu/~wenhao/">Wenhao Luo</a>,
+        </p>
+        <p class="paper-details"><em>IROS</em>, 2026</p>
+        <div class="paper-links">
+          <a href="https://arxiv.org/pdf/2607.16501">[Paper]</a>
+        </div>
+        <p class="paper-description">Safe model-based reinforcement learning (RL) has advanced safe robot learning by combining control theory 
+          with data-driven modeling, yet existing methods often overlook the control-affine structure of residual dynamics, resulting in conservative 
+          behavior or compromised safety guarantees. To address these limitations, we propose a certifiable safe model-based RL framework that learns 
+          control-affine dynamics using Affine Random Fourier Features and integrates adaptive conformal prediction with control barrier functions to 
+          provide principled and efficient controller synthesis for a safe policy.
+        </p>
+      </div>
+    </article>
+
+    <article class="paper">
+      <div class="paper-media">
+        <video class="paper-video" width="100%" height="100%" muted autoplay loop>
+          <source src="project/icra25.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div class="paper-content">
+        <b class="paper-title">Computationally and sample efficient safe reinforcement learning using adaptive conformal prediction</b>
+        <p class="paper-authors">
+          <a href="https://haozhou000.github.io/">Hao Zhou</a>,
+          <a href="https://yanzezhang97.github.io/">Yanze Zhang</a>,
+          <a href="https://www.cs.uic.edu/~wenhao/">Wenhao Luo</a>,
+        </p>
+        <p class="paper-details"><em>ICRA</em>, 2025</p>
+        <div class="paper-links">
+          <a href="https://arxiv.org/abs/2503.17678">[Paper]</a>
+        </div>
+        <p class="paper-description">Safety is a critical challenge in learning-enabled autonomous systems, where accurately quantifying uncertainty 
+          in unknown dynamics is essential for achieving provably safe and efficient control policies. However, existing approaches often rely on 
+          specific data-driven models, which can limit computational efficiency and affect the reliability of uncertainty quantification. We propose 
+          a provably sample-efficient episodic safe learning framework that integrates Quadrature Fourier Features, Adaptive Conformal Prediction, 
+          and Control Barrier Functions for precise dynamics approximation, uncertainty-aware safety constraints, and safe exploration. 
+          The proposed framework achieves robust safety guarantees while enabling near-optimal nonlinear control, as demonstrated through 
+          theoretical analysis and simulation results.
+        </p>
+    </article>
+
+
+    <article class="paper">
+      <div class="paper-media">
+        <video class="paper-video" width="100%" height="100%" muted autoplay loop>
+          <source src="project/acc24.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div class="paper-content">
+        <b class="paper-title">Safety-critical control with uncertainty quantification using adaptive conformal prediction</b>
+        <p class="paper-authors">
+          <a href="https://haozhou000.github.io/">Hao Zhou</a>,
+          <a href="https://yanzezhang97.github.io/">Yanze Zhang</a>,
+          <a href="https://www.cs.uic.edu/~wenhao/">Wenhao Luo</a>,
+        </p>
+        <p class="paper-details"><em>ACC</em>, 2024</p>
+        <div class="paper-links">
+          <a href="https://arxiv.org/abs/2407.03569">[Paper]</a>
+        </div>
+        <p class="paper-description">Safety assurance is critical for robotic systems operating in uncertain real-world environments, 
+          where existing methods often rely on predefined uncertainty distributions that may lead to violated guarantees under 
+          distribution mismatch. We propose a distribution-free safe control framework that leverages Adaptive Conformal Prediction 
+          to dynamically quantify prediction uncertainty from online observations and integrates it with probabilistic Control Barrier Functions 
+          to construct uncertainty-aware safety constraints. By incorporating these constraints into Model Predictive Control, 
+          the proposed framework enables robots to adapt to unknown motion noise distributions while providing formal high-probability 
+          safety guarantees. Simulation results on multi-robot systems demonstrate the effectiveness of the proposed approach in achieving 
+          safe control.
+        </p>
+    </article>
+
+  <section class="teaching">
+    <h2>Teaching</h2>
+    <ul>
+      <li>Teaching Assistant, <a>UIC CS 411</a>, Fall 2025, Spring 2026</li>
+    </ul>
+  </section>
+
+
+  <section class="service">
+    <h2>Professional Service</h2>
+    <ul>
+      <li>Conference Reviewer: ICRA (2025), IROS (2026), ACC (2025), CDC (2026)</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Template from <a href="https://jonbarron.info/">Jon Barron's website</a></p>
+  </footer>
+
+</body>
+
+</html>
